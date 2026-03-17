@@ -1,0 +1,13 @@
+version: "1"
+
+settings:
+  failFast: true
+
+projects:
+  - name: gradle-app
+    type: gradle
+    path: .
+    gradle:
+      task: build
+      wrapper: false
+      daemon: false

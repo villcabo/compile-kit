@@ -1,0 +1,45 @@
+version: "1"
+
+settings:
+  parallel: true
+  maxConcurrency: 4
+  failFast: true
+  outputFormat: text
+
+vars:
+  APP_ENV: staging
+
+registries:
+  staging:
+    url: "https://registry.example.com"
+    tag: latest
+    isProd: false
+
+projects:
+  - name: my-api
+    type: gradle
+    path: ./services/api
+    gradle:
+      task: build
+      wrapper: true
+
+  - name: my-frontend
+    type: angular
+    path: ./apps/frontend
+    angular:
+      configuration: production
+      optimization: true
+
+  - name: my-service
+    type: go
+    path: ./services/worker
+    go:
+      main: ./cmd/worker
+      output: bin/worker
+
+  - name: my-node-app
+    type: node
+    path: ./apps/node
+    node:
+      script: build
+      packageManager: npm

@@ -1,0 +1,10 @@
+{
+  "name": "angular-app",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "ng build",
+    "build:production": "ng build --configuration production"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}

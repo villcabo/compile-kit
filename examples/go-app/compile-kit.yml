@@ -1,0 +1,19 @@
+version: "1"
+
+settings:
+  failFast: true
+
+projects:
+  - name: go-app
+    type: go
+    path: .
+    go:
+      main: .
+      output: ./dist/go-app
+      os: [linux, darwin]
+      arch: [amd64, arm64]
+      ldflags:
+        - "-s -w"
+        - "-X main.Version=${DETECTED_VERSION}"
+      cgo: false
+      trimpath: true

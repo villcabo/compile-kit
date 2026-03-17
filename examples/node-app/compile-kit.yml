@@ -1,0 +1,13 @@
+version: "1"
+
+settings:
+  failFast: true
+
+projects:
+  - name: node-app
+    type: node
+    path: .
+    node:
+      script: build
+      packageManager: npm
+      installFirst: false

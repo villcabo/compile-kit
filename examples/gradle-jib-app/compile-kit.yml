@@ -1,0 +1,21 @@
+version: "1"
+
+settings:
+  failFast: true
+
+projects:
+  - name: gradle-jib-app
+    type: gradle
+    path: .
+    gradle:
+      build_tool: jib
+      task: jib
+      wrapper: false
+      daemon: false
+
+registries:
+  dev:
+    url: registry.dev.example.com
+    tag: latest
+  prod:
+    url: registry.prod.example.com

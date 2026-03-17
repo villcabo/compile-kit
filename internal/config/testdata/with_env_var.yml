@@ -1,0 +1,14 @@
+version: "1"
+
+registries:
+  prod:
+    url: "${REGISTRY_URL}"
+    tag: latest
+    isProd: true
+
+projects:
+  - name: my-app
+    type: go
+    path: ./cmd/app
+    go:
+      main: ./cmd/app

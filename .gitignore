@@ -1,0 +1,54 @@
+# Binary (solo el ejecutable compilado en la raíz)
+/compile-kit
+/compile-kit.exe
+dist/
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+
+# Build cache
+.compile-kit/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Examples build output
+examples/**/dist/
+examples/**/*.exe
+examples/**/go-app/go-app
+examples/**/go-app/go-app-*
+
+# Gradle
+.gradle/
+**/build/
+!src/**/build/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Angular
+.angular/
+
+# Test coverage
+coverage/
+*.coverprofile

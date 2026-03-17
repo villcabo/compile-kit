@@ -1,0 +1,7 @@
+version: "1"
+
+projects:
+  - type: go
+    path: ./services/worker
+    go:
+      main: ./cmd/worker

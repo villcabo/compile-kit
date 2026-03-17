@@ -1,0 +1,6 @@
+version: "1"
+
+projects:
+  - name: bad-project
+    type: ruby
+    path: ./services/bad

@@ -1,0 +1,15 @@
+version: "1"
+
+settings:
+  failFast: true
+
+projects:
+  - name: angular-app
+    type: angular
+    path: .
+    angular:
+      configuration: production
+      outputPath: ./dist/angular-app
+      sourceMap: false
+      budgets: true
+      baseHref: "/"
